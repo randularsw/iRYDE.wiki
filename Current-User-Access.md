@@ -15,8 +15,5 @@
 # Access in Functional components
 `const context = useContext(UserContext);`
 
-## Get user when page load (In the beginning of the function)
-`const userData = await this.context.currentUser();`
-
 ## Use in html:
 `{context.state}`
