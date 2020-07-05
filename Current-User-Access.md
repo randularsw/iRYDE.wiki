@@ -1,21 +1,22 @@
-# In Class components
-static contextType = UserContext;
+# Access in Class components (In the beginning of the class)
+`static contextType = UserContext;`
 
-## Access user when page load:
+## Get user when page load (in ComponentDidMount method)
 ***
 ### async componentDidMount() {
 ###     const userData = await this.context.currentUser();
 ###     this.setState(userData);
-###     console.log("userData", userData);
 ### }
 ***
 
 ## Use in html:
 `{this.context.state}`
 
+# Access in Functional components
+`const context = useContext(UserContext);`
 
-# In Fuctional components
-const context = useContext(UserContext);
+## Get user when page load (In the beginning of the function)
+`const userData = await this.context.currentUser();`
 
 ## Use in html:
 `{context.state}`
